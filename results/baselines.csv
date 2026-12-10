@@ -1,0 +1,7 @@
+Model,MAE,RMSE,R2
+Konstanta (prosek treninga),177.638,235.991,-0.15
+Profil sat x radni dan (trening),106.138,148.946,0.542
+Naivni (pre 1h),86.135,130.247,0.65
+Sezonski naivni (pre 24h),79.563,133.146,0.634
+Sezonski naivni (pre 168h),62.473,106.371,0.766
+Prosek istog sata (7 dana),83.196,120.72,0.699
