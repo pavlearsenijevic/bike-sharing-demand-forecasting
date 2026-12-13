@@ -12,3 +12,6 @@ data/processed/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Slike generisane iz sveski (u radu se koriste iz Word dokumenta)
+figures/
