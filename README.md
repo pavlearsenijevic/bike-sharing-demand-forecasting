@@ -21,6 +21,7 @@ Sveske se pokreću redom, iz foldera `notebooks/`:
 2. `02_feature_engineering.ipynb` – tretman rupa i konstrukcija obeležja; pravi `data/processed/hour_features.csv`
 3. `03_split_and_baselines.ipynb` – vremenska podela i baseline modeli; pravi `results/baselines.csv`
 4. `04_tree_models.ipynb` – Random Forest i XGBoost, podešavanje vremenskom unakrsnom validacijom; pišu `results/models.csv` i `results/hyperparameters.json`
+5. `05_mlp.ipynb` – MLP (skaliranje, ciklična obeležja, vremenska unakrsna validacija, 5 seed-ova); upisuje rezultate u `results/models.csv`
 
 ## Instalacija
 `pip install -r requirements.txt` (Python 3.13.7)
