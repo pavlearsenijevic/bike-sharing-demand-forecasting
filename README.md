@@ -20,6 +20,7 @@ Sveske se pokreću redom, iz foldera `notebooks/`:
 1. `01_data_analysis.ipynb` – analiza skupa podataka
 2. `02_feature_engineering.ipynb` – tretman rupa i konstrukcija obeležja; pravi `data/processed/hour_features.csv`
 3. `03_split_and_baselines.ipynb` – vremenska podela i baseline modeli; pravi `results/baselines.csv`
+4. `04_tree_models.ipynb` – Random Forest i XGBoost, podešavanje vremenskom unakrsnom validacijom; pišu `results/models.csv` i `results/hyperparameters.json`
 
 ## Instalacija
 `pip install -r requirements.txt` (Python 3.13.7)

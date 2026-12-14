@@ -3,3 +3,5 @@ numpy==2.3.2
 matplotlib==3.10.6
 seaborn==0.13.2
 ipykernel==6.30.1
+scikit-learn==1.7.1
+xgboost==3.4.1
