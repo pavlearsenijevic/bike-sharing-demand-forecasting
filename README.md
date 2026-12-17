@@ -12,7 +12,7 @@ https://doi.org/10.24432/C5W894
 ## Struktura
 - `data/` – ulazni podaci (`hour.csv`); `data/processed/` se generiše pokretanjem sveske 02
 - `notebooks/` – Jupyter sveske
-- `src/` – zajednički kod (učitavanje, vremenska podela, metrike)
+- `src/` – zajednički kod (učitavanje, vremenska podela, metrike, izgradnja obeležja i modela)
 - `results/` – tabele rezultata
 
 ## Redosled pokretanja
@@ -22,6 +22,7 @@ Sveske se pokreću redom, iz foldera `notebooks/`:
 3. `03_split_and_baselines.ipynb` – vremenska podela i baseline modeli; pravi `results/baselines.csv`
 4. `04_tree_models.ipynb` – Random Forest i XGBoost, podešavanje vremenskom unakrsnom validacijom; pišu `results/models.csv` i `results/hyperparameters.json`
 5. `05_mlp.ipynb` – MLP (skaliranje, ciklična obeležja, vremenska unakrsna validacija, 5 seed-ova); upisuje rezultate u `results/models.csv`
+6. `06_comparative_analysis.ipynb` – stabilnost na više seed-ova, analiza grešaka, važnost obeležja, ablacija i provera osetljivosti; piše u `results/`
 
 ## Instalacija
 `pip install -r requirements.txt` (Python 3.13.7)

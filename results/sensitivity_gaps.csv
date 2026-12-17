@@ -1,0 +1,4 @@
+Model,MAE_B (glavna),MAE_A (bez popunjavanja),razlika A-B,std_B,std_A
+Random Forest,33.68,33.63,-0.05,0.18,0.09
+XGBoost,32.12,32.09,-0.02,0.29,0.22
+MLP,30.41,31.1,0.69,0.89,0.76

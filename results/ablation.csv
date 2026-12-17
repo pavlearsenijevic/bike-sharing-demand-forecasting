@@ -1,0 +1,6 @@
+,Random Forest,XGBoost,MLP
+Sva obeležja,33.277,32.255,30.904
+Bez vremena,33.553,31.155,31.536
+Bez kalendara,37.157,37.23,34.943
+Bez istorije,91.9,95.64,94.224
+Samo kalendar,103.843,105.358,102.826
